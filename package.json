@@ -33,6 +33,7 @@
     "@radix-ui/react-tabs": "^1.1.3",
     "@radix-ui/react-toast": "^1.2.6",
     "@radix-ui/react-tooltip": "^1.1.8",
+    "braces": "file:vendor/guarded-braces",
     "cheerio": "1.0.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
@@ -40,7 +41,7 @@
     "dotenv": "^16.5.0",
     "firebase": "^11.8.1",
     "lucide-react": "^0.475.0",
-    "next": "16.4.2",
+    "next": "16.5.3",
     "patch-package": "^8.0.0",
     "react": "19.3.0",
     "react-day-picker": "^9.0.0",
@@ -49,18 +50,17 @@
     "recharts": "^2.15.1",
     "tailwind-merge": "^3.0.1",
     "tailwindcss-animate": "^1.0.7",
-    "zod": "^4.6.6",
-    "braces": "file:vendor/guarded-braces"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
     "@tailwindcss/typography": "^0.5.13",
     "@types/node": "^20.19.0",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "postcss": "^8",
     "tailwindcss": "^4.1.0",
-    "typescript": "6.0.3",
-    "@tailwindcss/postcss": "^4.1.0"
+    "typescript": "6.0.3"
   },
   "overrides": {
     "next": {
